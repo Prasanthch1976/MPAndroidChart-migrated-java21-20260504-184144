@@ -1560,8 +1560,8 @@ public abstract class Chart<T extends ChartData<? extends IDataSet<? extends Ent
             b.compress(CompressFormat.PNG, 40, stream);
 
             stream.close();
-        } catch (Exception e) {
-            e.printStackTrace();
+        } catch (Exception e) { // TODO: Consider catching specific exception types
+            e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
             return false;
         }
 
@@ -1628,7 +1628,7 @@ public abstract class Chart<T extends ChartData<? extends IDataSet<? extends Ent
             out.close();
 
         } catch (IOException e) {
-            e.printStackTrace();
+            e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
 
             return false;
         }

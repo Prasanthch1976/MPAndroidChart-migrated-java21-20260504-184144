@@ -66,19 +66,19 @@ public class SimpleChartDemo extends DemoBase {
 
             switch(pos) {
             case 0:
-                f = SineCosineFragment.newInstance();
+                f = SineCosineFragment.getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 17 → Target: Java 21;
                 break;
             case 1:
-                f = ComplexityFragment.newInstance();
+                f = ComplexityFragment.getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 17 → Target: Java 21;
                 break;
             case 2:
-                f = BarChartFrag.newInstance();
+                f = BarChartFrag.getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 17 → Target: Java 21;
                 break;
             case 3:
-                f = ScatterChartFrag.newInstance();
+                f = ScatterChartFrag.getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 17 → Target: Java 21;
                 break;
             case 4:
-                f = PieChartFrag.newInstance();
+                f = PieChartFrag.getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 17 → Target: Java 21;
                 break;
             }
 
